@@ -1,6 +1,7 @@
 ![](https://drive.google.com/file/d/1tJqCNkg_8L1y-JVI3ret2mVT-yH_UeG9/view?usp=drive_link)
 
-# 🌐 ¡Bienvenido a la Revolución del Big Data en DataJourney Wiki!
+# 🌐 ¡Bienvenido a DataJourney Wiki!
+<la Revolución del Big Data>
 
 Soy Alejandra Avilán Castaño, ¡Exploremos juntos el Universo del Big Data!
 
