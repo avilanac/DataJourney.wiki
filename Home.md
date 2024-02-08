@@ -1,11 +1,8 @@
 ![](https://drive.google.com/file/d/1tJqCNkg_8L1y-JVI3ret2mVT-yH_UeG9/view?usp=drive_link)
 
 # 🌐 ¡Bienvenido a DataJourney Wiki!
-## la Revolución del Big Data
 
-Soy Alejandra Avilán Castaño, ¡Exploremos juntos el Universo del Big Data!
-
-🚀 ¡Bienvenido a DataJourney, tu destino definitivo para explorar el fascinante mundo del Big Data! En este viaje, nos sumergiremos en las vastas extensiones de datos, descubriremos las tecnologías más innovadoras y desentrañaremos los secretos detrás de las arquitecturas de datos poderosas.
+🚀 ¡Bienvenido a DataJourney, tu destino definitivo para explorar y sumergiremos en las vastas extensiones de datos, descubriremos las tecnologías más innovadoras y desentrañaremos los secretos detrás de las arquitecturas de datos poderosas.
 
 🌐 Navega por las Dimensiones del Big Data
 
@@ -21,3 +18,4 @@ Adéntrate en el arsenal de herramientas y tecnologías que impulsan el motor de
 
 ¡Emprende tu viaje con DataJourney Wiki! Este es el punto de partida para descubrir, aprender y sorprenderte en el emocionante mundo del Big Data. ¡Sujeta fuerte tu pasaporte digital y comencemos esta aventura juntos!
 
+Creado con entusiasmo por [Alejandra Avilán Castaño]. 2024
