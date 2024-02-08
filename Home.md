@@ -1,7 +1,5 @@
 # 🌐 ¡Bienvenido a DataJourney Wiki!
 
-![](https://drive.google.com/file/d/1tJqCNkg_8L1y-JVI3ret2mVT-yH_UeG9/view?usp=drive_link)
-
 🚀 ¡Bienvenido a DataJourney, tu destino definitivo para explorar y sumergiremos en las vastas extensiones de datos, descubriremos las tecnologías más innovadoras y desentrañaremos los secretos detrás de las arquitecturas de datos poderosas.
 
 🌐 Navega por las Dimensiones del Big Data
