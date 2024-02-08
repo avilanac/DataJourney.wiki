@@ -1,4 +1,4 @@
-![](https://www.freepik.es/foto-gratis/mujer-agradable-mochila-disfrutando-atardecer-colina_16327364.htm#query=woman%20journey&position=16&from_view=search&track=ais&uuid=30702cf2-ff2e-4022-9ab9-a946590ef714)
+![](file:///E:/Users/DELL/Downloads/mujer-agradable-mochila-disfrutando-atardecer-colina.jpg)
 
 # ¡Bienvenido a Data Journey Wiki!
 
