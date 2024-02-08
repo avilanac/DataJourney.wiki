@@ -15,5 +15,3 @@ Atrévete a explorar las vastas llanuras de análisis de datos. Descubre cómo l
 Adéntrate en el arsenal de herramientas y tecnologías que impulsan el motor del Big Data. Desde bases de datos distribuidas hasta plataformas de procesamiento en tiempo real, equiparás tu caja de herramientas con lo último y lo mejor.
 
 ¡Emprende tu viaje con DataJourney Wiki! Este es el punto de partida para descubrir, aprender y sorprenderte en el emocionante mundo del Big Data. ¡Sujeta fuerte tu pasaporte digital y comencemos esta aventura juntos!
-
-Creado con entusiasmo por [Alejandra Avilán Castaño]. 2024
