@@ -1,4 +1,4 @@
-![](file:///E:/Users/DELL/Downloads/mujer-agradable-mochila-disfrutando-atardecer-colina.jpg)
+![](https://co.pinterest.com/pin/508414245447159479/)
 
 # ¡Bienvenido a Data Journey Wiki!
 
